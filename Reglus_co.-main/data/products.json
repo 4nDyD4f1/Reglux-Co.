@@ -1,0 +1,50 @@
+[
+  {
+    "id": "midnight-core",
+    "name": "Midnight Core Hoodie",
+    "price": 249000,
+    "category": "Pullover",
+    "badge": "Best Seller",
+    "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80",
+    "description": "Hoodie fleece tebal dengan potongan clean, cocok buat daily wear dan layering.",
+    "colors": ["Hitam", "Charcoal", "Navy"],
+    "sizes": ["S", "M", "L", "XL"],
+    "stock": 38
+  },
+  {
+    "id": "sage-weekend",
+    "name": "Sage Weekend Hoodie",
+    "price": 279000,
+    "category": "Oversize",
+    "badge": "New Drop",
+    "image": "https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=900&q=80",
+    "description": "Oversize hoodie warna earthy dengan rib lembut dan kantong depan luas.",
+    "colors": ["Sage", "Cream", "Mocha"],
+    "sizes": ["M", "L", "XL", "XXL"],
+    "stock": 24
+  },
+  {
+    "id": "zip-city",
+    "name": "Zip City Hoodie",
+    "price": 299000,
+    "category": "Zip Hoodie",
+    "badge": "Ready Stock",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
+    "description": "Zip hoodie praktis untuk commute, kampus, dan kerja santai.",
+    "colors": ["Grey", "Black", "Maroon"],
+    "sizes": ["S", "M", "L", "XL"],
+    "stock": 31
+  },
+  {
+    "id": "graphic-noise",
+    "name": "Graphic Noise Hoodie",
+    "price": 319000,
+    "category": "Graphic",
+    "badge": "Limited",
+    "image": "https://images.unsplash.com/photo-1506629905607-d405d7d3b0d2?auto=format&fit=crop&w=900&q=80",
+    "description": "Hoodie graphic print kecil di dada dan print statement di punggung.",
+    "colors": ["Off White", "Black"],
+    "sizes": ["M", "L", "XL"],
+    "stock": 12
+  }
+]

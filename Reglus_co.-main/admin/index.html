@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-store">
+  <title>Admin Panel - Reglux Co.</title>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20260521">
+  <script src="../assets/js/config.js?v=20260521"></script>
+</head>
+<body>
+  <main class="admin-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">RC</span><span>Admin</span></a>
+      <button class="tab active" data-tab="dashboard">Dashboard</button>
+      <button class="tab" data-tab="products">Produk</button>
+      <button class="tab" data-tab="orders">Pesanan</button>
+      <button id="logoutBtn">Logout</button>
+    </aside>
+    <section class="admin-main">
+      <div id="dashboard" class="admin-view">
+        <div class="section-title"><h1>Dashboard</h1><p>Ringkasan toko dari data produk dan pesanan localStorage.</p></div>
+        <div class="stats">
+          <div class="stat"><span class="muted">Total Pesanan</span><strong id="statOrders">0</strong></div>
+          <div class="stat"><span class="muted">Total Produk</span><strong id="statProducts">0</strong></div>
+          <div class="stat"><span class="muted">Pendapatan Estimasi</span><strong id="statRevenue">Rp0</strong></div>
+        </div>
+      </div>
+      
+      <div id="products" class="admin-view" hidden>
+        <div class="section-title"><h1>CRUD Produk</h1><p>Foto memakai URL gambar agar tetap cocok untuk static hosting.</p></div>
+        
+        <form id="productForm" class="admin-form panel">
+          <input name="id" type="hidden">
+          
+          <div class="field"><label>Nama</label><input name="name" required placeholder="Reglux jaket Bomber Black Unisex"></div>
+          
+          <div class="field">
+            <label>Kategori</label>
+            <select name="category" required>
+              <option value="">Pilih Kategori</option>
+              <option value="Bomber">Bomber</option>
+              <option value="Hoodie">Hoodie</option>
+              <option value="Crewneck">Crewneck</option>
+              <option value="T-Shirt">T-Shirt</option>
+            </select>
+          </div>
+          
+          <div class="field">
+            <label>Badge</label>
+            <select name="badge">
+              <option value="">Tanpa Badge</option>
+              <option value="Best Seller">Best Seller</option>
+              <option value="New Arrival">New Arrival</option>
+              <option value="Diskon">Diskon</option>
+            </select>
+          </div>
+          
+          <div class="field"><label>Stok Total</label><input name="stock" type="number" required placeholder="38"></div>
+          <div class="field full"><label>URL Foto</label><input name="image" required placeholder="https://images.unsplash.com/..."></div>
+          <div class="field full"><label>Deskripsi</label><textarea name="description" required placeholder="Jaket Bomber Black Unisex tebal dengan potongan clean..."></textarea></div>
+          <div class="field full"><label>Warna (Pisahkan dengan koma)</label><input name="colors" required placeholder="Hitam, Charcoal, Navy"></div>
+          
+          <div class="field full" style="margin-bottom: 15px;">
+            <label style="font-weight: bold; display: block; margin-bottom: 8px;">Varian Ukuran & Harga</label>
+            <div id="variantContainer">
+              </div>
+            <button type="button" class="btn secondary" id="addVariantBtn" style="margin-top: 8px; font-size: 13px; padding: 6px 12px;">+ Tambah Varian Ukuran</button>
+          </div>
+          
+          <div class="field full"><button class="btn blue" type="submit" style="width: 100%;">Simpan Produk</button></div>
+        </form>
+        <div id="productTable" class="table-wrap"></div>
+      </div>
+      
+      <div id="orders" class="admin-view" hidden>
+        <div class="section-title"><h1>History Pesanan</h1><p>Pesanan masuk saat checkout dilakukan di browser yang sama.</p></div>
+        <div class="hero-actions">
+          <button id="exportJson" class="btn secondary">Export JSON</button>
+          <button id="exportCsv" class="btn secondary">Export CSV</button>
+          <button id="seedOrders" class="btn blue">Tambah Contoh</button>
+        </div>
+        <div id="orderTable" class="table-wrap" style="margin-top:16px"></div>
+      </div>
+    </section>
+  </main>
+  <script src="../assets/js/admin.js?v=20260521"></script>
+</body>
+</html>
